@@ -1,0 +1,55 @@
+// só existe 151 pokemons
+// o resto é frescura
+
+// meus pokemons
+
+// 6 pokemons
+
+// let nomePokemon1 = "Pikachu"
+// let nomePokemon2 = "Charmander"
+// let nomePokemon3 = "Bulbasaur"
+// let nomePokemon4 = "Squirtle"
+// let nomePokemon5 = "Snorlax"
+// let nomePokemon6 = "Meowth"
+
+// let tipoPokemon1 = "Raio"
+// let tipoPokemon2 = "Fogo"
+// let tipoPokemon3 = "Terra"
+// let tipoPokemon4 = "Agua"
+// let tipoPokemon5 = "Normal"
+// let tipoPokemon6 = "Normal"
+
+// let pokemon1 = {
+//     //Chave: Valor
+//     nome:"Pikachu",
+//     tipo:"Raio",
+//     habilidade:"Shock do Trovão",
+//     ataque:100,
+//     defesa:120,
+//     apresentacao: () => {
+//         // comando this -> Ele é uma referencia a ele mesmo
+//         return `Dados Pokemon \nNome : ${this.nome} \nTipo: ${this.tipo} \nHabilidade: ${this.habilidade}` 
+//     }
+// }
+
+// console.log(pokemon1.apresentacao())
+
+// console.log(pokemon1.nome)
+// console.log(pokemon1.habilidade)
+// console.log(pokemon1.ataque)
+// console.log(pokemon1.defesa)
+
+// pokemon1.defesa = 100 //Atualizar qualquer informação.
+
+// console.log(pokemon1.defesa)
+
+// class Pessoa {
+//     constructor(nomePessoa, idadePessoa, profissaoPessoa){
+//         this.nome = nomePessoa
+//         this.idade = idadePessoa
+//         this.profissao = profissaoPessoa
+//     }
+//     quemSouEu(){
+//         return `Oi, eu sou o ${this.nome}, tenho ${this.idade} anos e trabalho com ${this.profissao}`
+//     }
+// }
